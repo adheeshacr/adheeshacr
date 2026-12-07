@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="Adheesha Rathnasinghe – Project Coordinator, Business Analysis and QA Expertise">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#e8eef5"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="1199" height="239" rx="16" fill="url(#bg)" stroke="#d5dde7"/>
+  <g opacity="0.55" stroke="#d5dde7" stroke-width="1">
+    <path d="M860 0 L1200 220"/><path d="M920 0 L1200 180"/><path d="M980 0 L1200 140"/><path d="M800 0 L1160 240"/><path d="M740 0 L1100 240"/>
+  </g>
+  <rect x="60" y="58" width="5" height="92" rx="2.5" fill="#3b6a9a"/>
+  <text x="86" y="100" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="42" font-weight="700" fill="#1e3a5f">Adheesha Rathnasinghe</text>
+  <text x="86" y="140" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" fill="#475569">Project Coordinator  ·  Business Analysis  ·  QA Expertise</text>
+  <g font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" fill="#3b6a9a">
+    <rect x="86" y="170" width="220" height="32" rx="16" fill="#ffffff" stroke="#c3d2e2"/>
+    <text x="196" y="191" text-anchor="middle">Plan  ·  Coordinate  ·  Deliver</text>
+    <rect x="318" y="170" width="240" height="32" rx="16" fill="#ffffff" stroke="#c3d2e2"/>
+    <text x="438" y="191" text-anchor="middle">Analyse  ·  Specify  ·  Trace</text>
+    <rect x="570" y="170" width="210" height="32" rx="16" fill="#ffffff" stroke="#c3d2e2"/>
+    <text x="675" y="191" text-anchor="middle">Test  ·  Verify  ·  Report</text>
+  </g>
+  <g transform="translate(995,120)" fill="none">
+    <circle r="72" stroke="#c3d2e2" stroke-width="2"/>
+    <circle r="50" stroke="#9fb6cf" stroke-width="2"/>
+    <circle r="28" fill="#ffffff" stroke="#3b6a9a" stroke-width="2.5"/>
+    <path d="M-11 0 l8 9 l15 -18" stroke="#3b6a9a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
