@@ -8,7 +8,7 @@ I help software projects **start right and finish right**. I'm happiest in the s
 
 My background in **Quality Assurance** shapes how I run projects. I ask *"how will we know this works?"* from day one, I keep every decision traceable, and I don't call anything "done" without evidence.
 
-> [!NOTE]
+
 > ### 🎯 Open to new opportunities
 > **Project Coordinator** · **Associate Project Manager** · **Business Analyst**
 >
