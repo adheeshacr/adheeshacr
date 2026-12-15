@@ -71,6 +71,20 @@ My background in **Quality Assurance** shapes how I run projects. I ask *"how wi
 
 *My role: QA Engineer in a team of five. I owned the Smallholder Management epic and the requirements testability review, and contributed to the BA and PM documents.*
 
+### 🎬 Product case study: [SidelineReel – AI-Assisted Youth Sports Video Platform](https://github.com/adheeshacr/sideline-reel-product-case-study)
+
+**Independent portfolio case study.** Product analysis, prioritisation and requirements for a youth sports video platform, centred on a workflow where AI suggests which player is in a clip and the coach makes the final decision. Built as an [interactive prototype](https://sideline-reel.ai.studio/) in Google AI Studio.
+
+| What I did | |
+|---|---|
+| 🧭 **Strategy** | Prioritised the most harmful problem (clips sent to the wrong family), deferred the Reel Editor and held off on livestreaming until there is evidence |
+| 📑 **Requirements** | 15 functional requirements and 8 user stories with *Given / When / Then* criteria, traced to test cases |
+| 🤖 **AI design** | Human-in-the-loop review: confirm, change or mark unidentified; only verified clips reach family reels; rejected an unsupported confidence threshold |
+| 🖥️ **Prototype** | 3 connected screens with simulated AI and sample data |
+| 🧪 **Testing** | Coordinated QA and regression testing: 2 defects found and fixed, and known sample-data limitations documented openly |
+
+*Problem evidence came from a case scenario; no customer research or business results are claimed. AI tools supported the analysis, prototype and testing.*
+
 ---
 
 ## 🧪 Quality Assurance
@@ -138,9 +152,9 @@ flowchart LR
 | :--- | :--- |
 | **Project & Delivery Management** | ![Jira](https://img.shields.io/badge/Jira-E3ECF7?style=for-the-badge&logo=jira&logoColor=1E3A5F) ![Confluence](https://img.shields.io/badge/Confluence-E3ECF7?style=for-the-badge&logo=confluence&logoColor=1E3A5F) ![Scrum](https://img.shields.io/badge/Scrum-E3ECF7?style=for-the-badge) ![Agile](https://img.shields.io/badge/Agile-E3ECF7?style=for-the-badge) |
 | **Planning & Governance** | ![Risk Management](https://img.shields.io/badge/Risk_Management-E3ECF7?style=for-the-badge) ![Stakeholder Management](https://img.shields.io/badge/Stakeholder_Management-E3ECF7?style=for-the-badge) ![Cost Forecasting](https://img.shields.io/badge/Cost_Forecasting-E3ECF7?style=for-the-badge) ![Change Control](https://img.shields.io/badge/Change_Control-E3ECF7?style=for-the-badge) |
-| **Business Analysis & Modelling** | ![Requirements & Traceability](https://img.shields.io/badge/Requirements_%26_Traceability-E1F1E8?style=for-the-badge) ![Process Mapping](https://img.shields.io/badge/Process_Mapping-E1F1E8?style=for-the-badge) ![Use Cases](https://img.shields.io/badge/Use_Cases-E1F1E8?style=for-the-badge) ![ER Diagrams](https://img.shields.io/badge/ER_Diagrams-E1F1E8?style=for-the-badge) ![Wireframes](https://img.shields.io/badge/Wireframes-E1F1E8?style=for-the-badge) ![User Stories](https://img.shields.io/badge/User_Stories-E1F1E8?style=for-the-badge) |
+| **Business Analysis & Modelling** | ![Requirements & Traceability](https://img.shields.io/badge/Requirements_%26_Traceability-E1F1E8?style=for-the-badge) ![Process Mapping](https://img.shields.io/badge/Process_Mapping-E1F1E8?style=for-the-badge) ![Use Cases](https://img.shields.io/badge/Use_Cases-E1F1E8?style=for-the-badge) ![ER Diagrams](https://img.shields.io/badge/ER_Diagrams-E1F1E8?style=for-the-badge) ![Wireframes](https://img.shields.io/badge/Wireframes-E1F1E8?style=for-the-badge) ![User Stories](https://img.shields.io/badge/User_Stories-E1F1E8?style=for-the-badge) ![Prioritisation](https://img.shields.io/badge/Prioritisation-E1F1E8?style=for-the-badge) ![Prototyping](https://img.shields.io/badge/Prototyping-E1F1E8?style=for-the-badge) |
 | **API & Functional Testing** | ![Postman](https://img.shields.io/badge/Postman-FCEBDD?style=for-the-badge&logo=postman&logoColor=1E3A5F) ![Scandium](https://img.shields.io/badge/Scandium-FCEBDD?style=for-the-badge) ![REST APIs](https://img.shields.io/badge/REST_APIs-FCEBDD?style=for-the-badge) ![Regression Testing](https://img.shields.io/badge/Regression_Testing-FCEBDD?style=for-the-badge) |
-| **AI-assisted Testing** | ![RovaAI](https://img.shields.io/badge/RovaAI-ECE8F8?style=for-the-badge) ![Exploratory Testing](https://img.shields.io/badge/Exploratory_Testing-ECE8F8?style=for-the-badge) ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-ECE8F8?style=for-the-badge) |
+| **AI-assisted Testing** | ![RovaAI](https://img.shields.io/badge/RovaAI-ECE8F8?style=for-the-badge) ![Exploratory Testing](https://img.shields.io/badge/Exploratory_Testing-ECE8F8?style=for-the-badge) ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-ECE8F8?style=for-the-badge) ![Google AI Studio](https://img.shields.io/badge/Google_AI_Studio-ECE8F8?style=for-the-badge) ![Human-in-the-Loop Design](https://img.shields.io/badge/Human--in--the--Loop_Design-ECE8F8?style=for-the-badge) |
 | **Documentation & Collaboration** | ![Git](https://img.shields.io/badge/Git-E9EDF2?style=for-the-badge&logo=git&logoColor=1E3A5F) ![GitHub](https://img.shields.io/badge/GitHub-E9EDF2?style=for-the-badge&logo=github&logoColor=1E3A5F) ![Markdown](https://img.shields.io/badge/Markdown-E9EDF2?style=for-the-badge&logo=markdown&logoColor=1E3A5F) ![Mermaid](https://img.shields.io/badge/Mermaid-E9EDF2?style=for-the-badge&logo=mermaid&logoColor=1E3A5F) ![Google Workspace](https://img.shields.io/badge/Google_Workspace-E9EDF2?style=for-the-badge&logo=google&logoColor=1E3A5F) ![Excel](https://img.shields.io/badge/Excel-E9EDF2?style=for-the-badge&logo=microsoftexcel&logoColor=1E3A5F) |
 
 ---
